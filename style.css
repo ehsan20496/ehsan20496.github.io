@@ -15,7 +15,26 @@ h1 em{font-style:normal;color:#888}
 .intro{font-size:19px;color:#bbb;margin:0 0 32px}
 .button{display:inline-flex;gap:25px;border:1px solid #777;padding:10px 22px;font-size:13px;transition:.2s}
 .button:hover{background:#eee;color:#111}
-.portrait{height:430px;border:1px solid #444;background:linear-gradient(145deg,#242424,#090909);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#777;text-align:center}
+.portrait{
+  height:500px;
+  max-width:430px;
+  width:100%;
+  margin:auto;
+  border:1px solid #555;
+  overflow:hidden;
+  background:#111;
+  position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.5);
+}
+
+.portrait img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center 25%;
+  filter:grayscale(100%) contrast(1.08);
+}
 .portrait-mark{font:100px Arial;font-weight:bold;color:#333;border:1px solid #444;border-radius:50%;width:190px;height:190px;display:grid;place-items:center;margin-bottom:15px}
 .portrait p{margin:0;color:#aaa}.portrait small{font-size:10px}
 .vertical-note{position:absolute;left:3vw;bottom:80px;writing-mode:vertical-rl;font:10px Arial;letter-spacing:3px;color:#666}
